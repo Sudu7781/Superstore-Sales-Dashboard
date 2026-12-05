@@ -20,8 +20,7 @@ An interactive sales performance dashboard built using Tableau with the Sample S
 - Interactive Dashboard
 
 ## Project File
-## Dashboard Preview
-[Superstore Dashboard](Superstore-Dashboard.png)
+## Dashboard Preview (Superstore-Dashboard.png)
 The packaged Tableau workbook (`.twbx`) is included in this repository.
 
 ## How to View
